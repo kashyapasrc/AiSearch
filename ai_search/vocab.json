@@ -1,0 +1,18 @@
+{
+  "<OOV>": 1,
+  "wallet": 2,
+  "show": 3,
+  "my": 4,
+  "package": 5,
+  "open": 6,
+  "orders": 7,
+  "track": 8,
+  "order": 9,
+  "history": 10,
+  "where": 11,
+  "is": 12,
+  "check": 13,
+  "shipment": 14,
+  "balance": 15,
+  "payment": 16
+}

@@ -1,0 +1,12 @@
+---
+alwaysApply: true
+description: A step by step guide to create a new screen in the app. 
+---
+
+# Add new screen guide
+
+
+1. **:UI Model:** : domain/model/feature/{feature}UIModel.kt
+2. **:ScreenState:** : 
+
+
